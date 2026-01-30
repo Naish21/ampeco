@@ -1,0 +1,12 @@
+pyside6
+httpx
+pydantic
+pydantic-settings
+duckdb
+polars
+pdfminer.six
+python-dotenv
+pytest
+pytest-qt
+pytest-asyncio
+pyarrow

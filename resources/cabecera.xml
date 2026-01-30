@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sum="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroLR.xsd" xmlns:sum1="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd"><soapenv:Header/>
+<soapenv:Body>
+<sum:SuministroLRFacturasEmitidas>
+<sum1:Cabecera>
+    <sum1:IDVersionSii>{cabecera_version_sii}</sum1:IDVersionSii>
+    <sum1:Titular>
+        <sum1:NombreRazon>{titular_nombre}</sum1:NombreRazon>
+        <sum1:NIF>{titular_nif}</sum1:NIF>
+    </sum1:Titular>
+    <sum1:TipoComunicacion>{cabecera_tipo_comunicacion}</sum1:TipoComunicacion>
+</sum1:Cabecera>
+{facturas}
+</sum:SuministroLRFacturasEmitidas>
+</soapenv:Body>
+</soapenv:Envelope>

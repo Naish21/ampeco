@@ -1,0 +1,36 @@
+<sum:RegistroLRFacturasEmitidas>
+    <sum1:PeriodoLiquidacion>
+        <sum1:Ejercicio>{periodo_liq_ejercicio}</sum1:Ejercicio>
+        <sum1:Periodo>{periodo_liq_periodo}</sum1:Periodo>
+    </sum1:PeriodoLiquidacion>
+    <sum:IDFactura>
+        <sum1:IDEmisorFactura>
+            <sum1:NIF>{factura_emisor_nif}</sum1:NIF>
+        </sum1:IDEmisorFactura>
+        <sum1:NumSerieFacturaEmisor>{factura_emisor_ns}</sum1:NumSerieFacturaEmisor>
+        <sum1:FechaExpedicionFacturaEmisor>{factura_emisor_fecha_exp}</sum1:FechaExpedicionFacturaEmisor>
+    </sum:IDFactura>
+    <sum:FacturaExpedida>
+        <sum1:TipoFactura>{facturaexpedida_tipofactura}</sum1:TipoFactura>
+        <sum1:FechaOperacion>{facturaexpedida_fechaoperacion}</sum1:FechaOperacion>
+        <sum1:ClaveRegimenEspecialOTrascendencia>{facturaexpedida_claveregimenespecialotrascendencia}</sum1:ClaveRegimenEspecialOTrascendencia>
+        <sum1:DescripcionOperacion>{facturaexpedida_descripcionoperacion}</sum1:DescripcionOperacion>
+        <sum1:FacturaSinIdentifDestinatarioAritculo6.1.d>{facturaexpedida_facturasinidentifdestinatarioaritculo6}</sum1:FacturaSinIdentifDestinatarioAritculo6.1.d>
+        <sum1:TipoDesglose>
+            <sum1:DesgloseFactura>
+                <sum1:Sujeta>
+                    <sum1:NoExenta>
+                        <sum1:TipoNoExenta>{noexenta_tiponoexenta}</sum1:TipoNoExenta>
+                        <sum1:DesgloseIVA>
+                            <sum1:DetalleIVA>
+                                <sum1:TipoImpositivo>{noexenta_desgloseiva_detalleiva_tipoimpositivo}</sum1:TipoImpositivo>
+                                <sum1:BaseImponible>{noexenta_desgloseiva_detalleiva_baseimponible}</sum1:BaseImponible>
+                                <sum1:CuotaRepercutida>{noexenta_desgloseiva_detalleiva_cuotarepercutida}</sum1:CuotaRepercutida>
+                            </sum1:DetalleIVA>
+                        </sum1:DesgloseIVA> 
+                    </sum1:NoExenta>
+                </sum1:Sujeta>
+            </sum1:DesgloseFactura>
+        </sum1:TipoDesglose>
+    </sum:FacturaExpedida>
+</sum:RegistroLRFacturasEmitidas>
